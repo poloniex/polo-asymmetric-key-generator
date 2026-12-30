@@ -1,0 +1,21 @@
+package.json
+  s_17dceb0c074a0b::t_7b879308202d23 41-42
+yarn.lock
+  s_17dceb0c074a0b::t_9ba69fa0fba904 1689-1692
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "ecad41bcf54ad7aa816a71ba18eaa162ae200cf6",
+  "prompts": {},
+  "sessions": {
+    "s_17dceb0c074a0b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "132e5c94-5e62-400b-bd19-4f66d165e1d9",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "“king.guo” <king.guo@poloniex.com>"
+    }
+  }
+}
