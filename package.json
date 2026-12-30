@@ -39,6 +39,7 @@
   "resolutions": {
     "builder-util-runtime": "^9.7.0",
     "brace-expansion": "^2.1.7",
-    "http-cache-semantics": "^4.3.0"
+    "http-cache-semantics": "^4.3.0",
+    "cross-spawn": "^7.1.0"
   }
 }
